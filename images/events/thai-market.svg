@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8f3e"/><stop offset=".55" stop-color="#ffcc49"/><stop offset="1" stop-color="#ff5c8a"/></linearGradient></defs>
+  <rect width="1200" height="675" rx="32" fill="url(#g)"/>
+  <path d="M0 180 L100 80 200 180 300 80 400 180 500 80 600 180 700 80 800 180 900 80 1000 180 1100 80 1200 180V0H0Z" fill="#fff" opacity=".18"/>
+  <circle cx="1030" cy="520" r="170" fill="#0d5ecf" opacity=".20"/>
+  <text x="72" y="105" fill="#fff" font-family="Arial" font-size="28" font-weight="700" letter-spacing="5">FOOD • CULTURE • COMMUNITY</text>
+  <text x="72" y="305" fill="#3d2a57" font-family="Arial" font-size="96" font-weight="900">SABAI THAI</text>
+  <text x="72" y="405" fill="#fff" font-family="Arial" font-size="96" font-weight="900">MARKET</text>
+  <text x="76" y="482" fill="#3d2a57" font-family="Arial" font-size="31" font-weight="700">STREET FOOD • GAMES • POP-UP</text>
+</svg>

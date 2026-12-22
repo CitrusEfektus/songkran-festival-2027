@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5b35d5"/><stop offset=".55" stop-color="#ff5ca8"/><stop offset="1" stop-color="#ffad42"/></linearGradient></defs>
+  <rect width="1200" height="675" rx="32" fill="url(#g)"/>
+  <circle cx="940" cy="190" r="150" fill="#ffe96b" opacity=".9"/>
+  <path d="M0 530 Q170 410 350 535 T700 520 T1050 530 T1300 500V675H0Z" fill="#2d1d75" opacity=".48"/>
+  <text x="70" y="105" fill="#fff" font-family="Arial" font-size="28" font-weight="700" letter-spacing="5">DII SABAI SPECIAL STAGE</text>
+  <text x="70" y="305" fill="#fff" font-family="Arial" font-size="102" font-weight="900">THAI MUSIC</text>
+  <text x="70" y="410" fill="#fff5b8" font-family="Arial" font-size="90" font-weight="900">SUNSET</text>
+  <text x="74" y="480" fill="#fff" font-family="Arial" font-size="30" font-weight="700">LIVE DJ • BAND • SUNSET SESSION</text>
+</svg>
