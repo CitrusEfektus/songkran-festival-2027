@@ -15,11 +15,7 @@ const t = ["2027-01-13", "2027-01-14", "2027-01-15"],
   },
   d = {
     events: [o],
-    banners: [
-      { id: 1, title: "Aloha Pasir Putih", image: "./fest/aloha.webp" },
-      { id: 2, title: "Songkran Festival", image: "./fest/led.png" },
-      { id: 3, title: "Dii Sabai", image: "./fest/dii-sabai.webp" },
-    ],
+    banners: [],
     tickets: [
       {
         id: "one-day",
@@ -49,31 +45,31 @@ const t = ["2027-01-13", "2027-01-14", "2027-01-15"],
       accountNumber: "—",
     },
   };
-let e;
-function c(a, n) {
+let i;
+function u(a, n) {
   var s;
   if (a === "/api/v1/public") return { data: d };
   if (a === "/api/v1/orders" && n.method === "POST") {
-    const i = n.body,
-      r = d.tickets.find((l) => l.id === i.ticketId);
+    const e = n.body,
+      r = d.tickets.find((c) => c.id === e.ticketId);
     return (
-      (e = {
+      (i = {
         invoice: "DEMO-" + Date.now(),
         ticketName: r.name,
         eventDate:
-          t[Number(((s = i.day) == null ? void 0 : s.split("-")[1]) || 1) - 1],
-        session: i.session,
-        qty: i.qty,
-        total: i.qty * r.price,
+          t[Number(((s = e.day) == null ? void 0 : s.split("-")[1]) || 1) - 1],
+        session: e.session,
+        qty: e.qty,
+        total: e.qty * r.price,
         status: "PENDING",
-        customer: { fullName: i.customer.fullName },
+        customer: { fullName: e.customer.fullName },
       }),
-      { data: e }
+      { data: i }
     );
   }
-  if (e && a === "/api/v1/orders/" + e.invoice) return { data: e };
+  if (i && a === "/api/v1/orders/" + i.invoice) return { data: i };
   throw Error(
     "Preview offline · Gunakan API uji untuk akses admin dan transaksi lainnya.",
   );
 }
-export { c as demoRequest };
+export { u as demoRequest };
