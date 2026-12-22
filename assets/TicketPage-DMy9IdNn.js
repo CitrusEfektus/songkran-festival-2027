@@ -215,7 +215,7 @@ function Fe() {
         ? "演示模式，请勿转账或使用真实数据。"
         : t === "en"
           ? "Preview only. Use test data and do not transfer money."
-          : "Simulasi saja. Gunakan data contoh dan jangan transfer uang.",
+          : "Simulasi saja. Ini pake yang punya agam tanpa payment gateway",
     he = async (s) => {
       if ((s.preventDefault(), L || (!o && !1) || A)) return;
       const c = "",
