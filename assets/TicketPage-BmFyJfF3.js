@@ -215,7 +215,7 @@ function Fe() {
         ? "演示模式，请勿转账或使用真实数据。"
         : t === "en"
           ? "Preview only. This is a simulation and then Not Payment Gateway because Agam, maybe manual again."
-          : "Simulasi saja. Ini harusnya Payment Gateway cuman nanti terserah agam",
+          : "Simulasi saja. Ini harusnya Payment Gateway cuman nanti terserah agam karena dia bagian Backend",
     he = async (s) => {
       if ((s.preventDefault(), L || (!o && !1) || A)) return;
       const c = "",
